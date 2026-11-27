@@ -23,7 +23,6 @@ git clone https://github.com/Lordputin404/android_vendor_xiaomi_munch -b 16.2 ve
 
 git clone https://github.com/munch-devs/android_vendor_xiaomi_munch-firmware vendor/xiaomi/munch-firmware
 
-#git clone https://github.com/SenseiiX/fusionX_sm8250 -b bkp kernel/xiaomi/munch
 git clone https://github.com/dumpcode404/xiaomi_sm8250_kernel_e404_fork -b staging-bpf kernel/xiaomi/munch
 cd kernel/xiaomi/munch
 git submodule update --init --remote --merge
