@@ -30,7 +30,9 @@ cd ../../..
 
 git clone https://github.com/Lordputin404/android_hardware_xiaomi hardware/xiaomi
 
-git clone https://github.com/Lordputin404/android_vendor_dolby -b main vendor/dolby
+#git clone https://github.com/Lordputin404/android_vendor_dolby -b main vendor/dolby
+
+https://github.com/Tsaritsa-Prjkt/android_hardware_dolby
 
 rm -rf packages/resources/devicesettings && git clone https://github.com/Meow-prjkt/android_packages_resources_devicesettings -b lineage-23.2 packages/resources/devicesettings
 
