@@ -38,7 +38,7 @@ rm -rf packages/resources/devicesettings && git clone https://github.com/Meow-pr
 
 #git clone https://github.com/munch-devs/android_vendor_xiaomi_miuicamera -b 16 vendor/xiaomi/miuicamera
 
-git clone https://github.com/skyyverse/proprietary_vendor_xiaomi_miuicamera vendor/xiaomi/camera
+git clone https://github.com/skyyverse/proprietary_vendor_xiaomi_miuicamera vendor/xiaomi/miuicamera
 
 git clone https://github.com/kenway214/packages_apps_TouchServices.git -b lineage-23.2 packages/apps/TouchServices
 
